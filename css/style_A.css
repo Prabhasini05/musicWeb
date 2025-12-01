@@ -1,0 +1,80 @@
+body {
+    background: linear-gradient(135deg, #a50fbc, #121212);
+    font-family: Arial;
+    color: white;
+    margin: 0;
+    padding: 20px;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.back-btn {
+    background: rgb(221, 214, 220);
+    color: black;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 10px;
+    position: absolute;
+    top: 40px;
+    left: 1380px;
+    font-weight: bold;
+}
+
+.title {
+    position: absolute;
+    top: 20px;
+    left: 30px;
+    font-size: 50px;
+    font-weight:bold;
+}
+
+.singer-img {
+    width: 250px;
+    border-radius: 20px;
+    margin-top: 10px;
+    box-shadow: 0 0 20px rgba(10, 218, 208, 0.3);
+    position: absolute;
+    top: 70px;
+    left: 40px;
+}
+
+.song-heading {
+    margin-top: 80px;
+    font-size: 28px;
+}
+
+.song-list {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+}
+
+.song-list li {
+    background: rgba(34, 200, 167, 0.51);
+    padding: 12px;
+    margin: 10px auto;
+    width: 260px;
+    border-radius: 12px;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.song-list li:hover {
+    background: #278f6e;
+    transform: translateX(10px);
+}
+
+.card-link {
+    display: inline-block;
+    background: #1DB954;
+    padding: 8px 15px;
+    border-radius: 10px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
